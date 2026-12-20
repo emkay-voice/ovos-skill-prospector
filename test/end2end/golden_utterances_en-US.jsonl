@@ -1,0 +1,28 @@
+{"utterance": "is there a skill for fairy tales", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "find a skill for fairy tales", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "does a skill for fairy tales exist", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "which skills are there for fairy tales", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "which ovos channel am i on", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "which channel am i on", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "which versions am i running", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "are you on alpha", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "how up to date are you", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "are my packages alpha", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "what's new in ovos", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "what changed in ovos last night", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "what changed last night in ovos", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "any news in ovos", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "how is weather skill doing", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "how is weather doing", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "what do you know about the weather skill", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "how healthy is weather skill", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "is weather skill up to date", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "which skill answers what time is it", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "which skill answers when i say what time is it", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "who answers what time is it", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "what happens when i say what time is it", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "how would you understand what time is it", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "which skill answers a sentence", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "what breaks if i remove weather", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "can i remove weather safely", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "what depends on weather", "lang": "en-US", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}

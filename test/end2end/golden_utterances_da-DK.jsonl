@@ -1,0 +1,28 @@
+{"utterance": "findes der en skill til eventyr", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "find en skill til eventyr", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "er der en skill til eventyr", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "hvilke skills findes der til eventyr", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "hvilken ovos kanal er jeg på", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "hvilken kanal er jeg på", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "hvilke versioner kører jeg", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "er du på alpha", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "hvor opdateret er du", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "er mine pakker alpha", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "hvad er der nyt i ovos", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "hvad er ændret i ovos", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "hvad er ændret i nat i ovos", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "er der nyt i ovos", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "hvordan har vejret det", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "hvordan har vejret skillen det", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "hvordan står det til med vejret", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "hvad ved du om vejret skillen", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "er vejret skillen opdateret", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "hvilken skill svarer på hvad er klokken", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "hvilken skill svarer når jeg siger hvad er klokken", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "hvem svarer på hvad er klokken", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "hvad sker der når jeg siger hvad er klokken", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "hvordan ville du forstå hvad er klokken", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "hvilken skill svarer på en sætning", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "hvad går i stykker hvis jeg fjerner vejret", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "kan jeg fjerne vejret uden problemer", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "hvad afhænger af vejret", "lang": "da-DK", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}

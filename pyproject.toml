@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-prospector"
+version = "0.1.0a1"
+description = "OpenVoiceOS' whole ecosystem, asked by voice: which skill would take a sentence, which OVOS channel this device is on, how a skill is doing, what's new and whether a skill for something exists. Made for Emkay, works on any OpenVoiceOS"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "atlas", "klondike", "developer"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-prospector>=0.1.0a1",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-prospector"
+Issues = "https://github.com/emkay-voice/ovos-skill-prospector/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-prospector/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-prospector.emkay-voice" = "ovos_skill_prospector:ProspectorSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_prospector"]
+
+[tool.setuptools.package-dir]
+ovos_skill_prospector = ""
+
+[tool.setuptools.package-data]
+ovos_skill_prospector = ["locale/**/*", "*.png", "*.svg"]

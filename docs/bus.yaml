@@ -1,0 +1,11 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.local_only.status:
+    when: at start, to know whether local only is on (ovos-PHAL-plugin-netpolicy answers)
+listens:
+  ovos.local_only.changed:
+    does: local only on or off – with it on, nothing is fetched and the answers come from what is kept
+  ovos.local_only.status.response:
+    does: the same, as the answer at start

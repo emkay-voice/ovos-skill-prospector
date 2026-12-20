@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-prospector.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-prospector",
+  "package_name": "ovos-skill-prospector",
+  "pip_spec": "ovos-skill-prospector",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Prospector",
+  "description": "Hele OpenVoiceOS spurgt med stemmen: hvilken skill ville tage en sætning, hvilken OVOS-kanal enheden er på, hvordan en skill har det, hvad der er nyt, og om der findes en skill til noget.",
+  "examples": [
+    "hvilken skill svarer på hvad er klokken",
+    "hvilken kanal er du på",
+    "hvordan har vejret skillen det",
+    "hvad er der nyt i open voice os",
+    "findes der en skill til eventyr",
+    "hvad går i stykker hvis jeg fjerner vejret"
+  ],
+  "tags": [
+    "emkay",
+    "openvoiceos",
+    "atlas",
+    "klondike",
+    "developer",
+    "about"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-prospector/main/icon.png"
+}
