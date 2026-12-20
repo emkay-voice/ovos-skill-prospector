@@ -28,6 +28,18 @@ SKILL_ID = "ovos-skill-prospector.emkay-voice"
 FILL = {
     "en-US": {"sentence": "what time is it", "skill": "weather", "topic": "fairy tales"},
     "da-DK": {"sentence": "hvad er klokken", "skill": "vejret", "topic": "eventyr"},
+    "nb-NO": {"sentence": "hva er klokka", "skill": "været", "topic": "vitser"},
+    "sv-SE": {"sentence": "vad är klockan", "skill": "vädret", "topic": "skämt"},
+    "ca-ES": {"sentence": "quina hora és", "skill": "temps", "topic": "acudits"},
+    "de-DE": {"sentence": "wie spät ist es", "skill": "wetter", "topic": "witze"},
+    "es-ES": {"sentence": "qué hora es", "skill": "tiempo", "topic": "chistes"},
+    "eu-ES": {"sentence": "zer ordu da", "skill": "eguraldia", "topic": "txiste"},
+    "fr-FR": {"sentence": "quelle heure est-il", "skill": "météo", "topic": "blagues"},
+    "gl-ES": {"sentence": "que hora é", "skill": "tempo", "topic": "chistes"},
+    "it-IT": {"sentence": "che ore sono", "skill": "meteo", "topic": "barzellette"},
+    "nl-NL": {"sentence": "hoe laat is het", "skill": "weer", "topic": "grappen"},
+    "pt-BR": {"sentence": "que horas são", "skill": "tempo", "topic": "piadas"},
+    "pt-PT": {"sentence": "que horas são", "skill": "tempo", "topic": "anedotas"},
 }
 
 

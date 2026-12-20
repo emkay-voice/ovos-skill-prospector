@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-prospector.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-prospector",
+  "package_name": "ovos-skill-prospector",
+  "pip_spec": "ovos-skill-prospector",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Prospector",
+  "description": "OpenVoiceOS osoa ahotsez galdetuta: zein skillek hartuko lukeen esaldi bat, zein OVOS kanaletan dagoen gailua, nola dagoen skill bat, zer berri dagoen eta zerbaitetarako skillik dagoen.",
+  "examples": [
+    "zein skillek erantzuten dio zer ordu da",
+    "zein kanal erabiltzen duzu",
+    "nola dago eguraldia skilla",
+    "zer berri dago open voice os en",
+    "ba al dago skillik txisteetarako"
+  ],
+  "tags": [
+    "emkay",
+    "openvoiceos",
+    "atlas",
+    "klondike",
+    "developer",
+    "about"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-prospector/main/icon.png"
+}

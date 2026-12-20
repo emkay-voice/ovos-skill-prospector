@@ -24,8 +24,6 @@ jobs:
           python-version: "3.12"
       - name: Tests
         run: |
-          # ovos-prospector until it is on PyPI
-          pip install -q "ovos-prospector @ git+https://github.com/emkay-voice/ovos-prospector"
           pip install -q -e ".[test]"
           pytest -q tests
       - name: Build

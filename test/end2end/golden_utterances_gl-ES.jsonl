@@ -1,0 +1,25 @@
+{"utterance": "hai un skill para chistes", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "busca un skill para chistes", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "que skills hai para chistes", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "en que canle ovos estou", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "que canle uso", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "que versións uso", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "estás en alpha", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "que actualizado estás", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "os meus paquetes son alpha", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "que hai de novo en ovos", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "que cambiou en ovos esta noite", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "hai novidades en ovos", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "como está o skill tempo", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "como está tempo", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "que sabes do skill tempo", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "está o skill tempo actualizado", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "que skill responde a que hora é", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "que skill responde cando digo que hora é", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "quen responde a que hora é", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "que pasa cando digo que hora é", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "como entenderías que hora é", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "que skill responde a unha frase", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "que se rompe se quito tempo", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "podo quitar tempo sen problemas", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "que depende de tempo", "lang": "gl-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}

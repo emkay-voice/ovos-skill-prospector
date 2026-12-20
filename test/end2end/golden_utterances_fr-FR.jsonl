@@ -1,0 +1,25 @@
+{"utterance": "y a-t-il un skill pour blagues", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "trouve un skill pour blagues", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "quels skills existent pour blagues", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "sur quel canal ovos suis-je", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "quel canal j'utilise", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "quelles versions j'utilise", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "es-tu sur alpha", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "es-tu à jour", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "mes paquets sont-ils alpha", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "quoi de neuf dans ovos", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "qu'est-ce qui a changé dans ovos cette nuit", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "y a-t-il des nouvelles dans ovos", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "comment va le skill météo", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "comment va météo", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "que sais-tu du skill météo", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "le skill météo est-il à jour", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "quel skill répond à quelle heure est-il", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "quel skill répond quand je dis quelle heure est-il", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "qui répond à quelle heure est-il", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "que se passe-t-il quand je dis quelle heure est-il", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "comment comprendrais-tu quelle heure est-il", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "quel skill répond à une phrase", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "qu'est-ce qui casse si je supprime météo", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "puis-je supprimer météo sans problème", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "qu'est-ce qui dépend de météo", "lang": "fr-FR", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}

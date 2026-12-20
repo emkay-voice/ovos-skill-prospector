@@ -1,0 +1,25 @@
+{"utterance": "is er een skill voor grappen", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "zoek een skill voor grappen", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "welke skills zijn er voor grappen", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "op welk ovos kanaal zit ik", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "welk kanaal gebruik ik", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "welke versies draai ik", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "zit je op alpha", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "hoe up to date ben je", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "zijn mijn pakketten alpha", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "wat is er nieuw in ovos", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "wat is er vannacht veranderd in ovos", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "is er nieuws in ovos", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "hoe gaat het met de weer skill", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "hoe gaat het met weer", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "wat weet je over de weer skill", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "is de weer skill bijgewerkt", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "welke skill beantwoordt hoe laat is het", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "welke skill antwoordt als ik hoe laat is het zeg", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "wie beantwoordt hoe laat is het", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "wat gebeurt er als ik hoe laat is het zeg", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "hoe zou je hoe laat is het begrijpen", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "welke skill beantwoordt een zin", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "wat gaat er kapot als ik weer verwijder", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "kan ik weer zonder problemen verwijderen", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "wat hangt af van weer", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}

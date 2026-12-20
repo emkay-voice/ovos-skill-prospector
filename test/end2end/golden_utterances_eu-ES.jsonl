@@ -1,0 +1,25 @@
+{"utterance": "ba al dago skillik txiste rako", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "bilatu skill bat txiste rako", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "zein skill daude txiste rako", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "find_skill.intent", "machine_generated": true}
+{"utterance": "zein ovos kanaletan nago", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "zein kanal erabiltzen dut", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "zein bertsio erabiltzen ditut", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "alpha kanalean zaude", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "zein eguneratuta zaude", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "nire paketeak alpha dira", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "my_channel.intent", "machine_generated": true}
+{"utterance": "zer berri dago ovos en", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "zer aldatu da ovos en gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "berririk ba al dago ovos en", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
+{"utterance": "nola dago eguraldia skilla", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "nola dago eguraldia", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "zer dakizu eguraldia skillari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "eguraldia skilla eguneratuta dago", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "zein skillek erantzuten dio zer ordu da", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "zein skillek erantzuten du zer ordu da esaten dudanean", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "nork erantzuten dio zer ordu da", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "zer gertatzen da zer ordu da esaten dudanean", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "nola ulertuko zenuke zer ordu da", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "zein skillek erantzuten dio esaldi bati", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
+{"utterance": "zer hautsiko da eguraldia kentzen badut", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "eguraldia arazorik gabe ken dezaket", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}
+{"utterance": "zer dago eguraldia menpe", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "would_break.intent", "machine_generated": true}

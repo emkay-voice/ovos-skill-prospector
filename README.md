@@ -34,7 +34,11 @@ The atlas' files are kept on the device and renewed every six hours while the ne
 
 ## Languages
 
-English and Danish. Other languages are welcome through [OVOS Localize](https://openvoiceos.github.io/ovos-localize/).
+ca-ES, da-DK, de-DE, en-US, es-ES, eu-ES, fr-FR, gl-ES, it-IT, nb-NO, nl-NL, pt-BR, pt-PT and sv-SE – everything it says and hears.
+
+English and Danish are written by hand. Every other language is a machine translation and has only been read through loosely by a native Dane. Corrections are very welcome, via [OVOS Localize](https://openvoiceos.github.io/ovos-localize/) or a pull request.
+
+Following a sentence works in each language the atlas has enough of the skills' own sentences for (19 at the moment). When it can't follow one in your language, it uses English.
 
 ## Category
 **Information**

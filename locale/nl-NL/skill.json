@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-prospector.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-prospector",
+  "package_name": "ovos-skill-prospector",
+  "pip_spec": "ovos-skill-prospector",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Prospector",
+  "description": "Heel OpenVoiceOS gevraagd met je stem: welke skill een zin zou nemen, op welk OVOS-kanaal het apparaat zit, hoe het met een skill gaat, wat er nieuw is en of er een skill voor iets bestaat.",
+  "examples": [
+    "welke skill beantwoordt hoe laat is het",
+    "welk kanaal gebruik je",
+    "hoe gaat het met de weer skill",
+    "wat is er nieuw in open voice os",
+    "is er een skill voor grappen"
+  ],
+  "tags": [
+    "emkay",
+    "openvoiceos",
+    "atlas",
+    "klondike",
+    "developer",
+    "about"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-prospector/main/icon.png"
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-prospector.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-prospector",
+  "package_name": "ovos-skill-prospector",
+  "pip_spec": "ovos-skill-prospector",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Prospector",
+  "description": "Tout OpenVoiceOS, demandé à la voix : quel skill prendrait une phrase, sur quel canal OVOS est l'appareil, comment va un skill, quoi de neuf et s'il existe un skill pour quelque chose.",
+  "examples": [
+    "quel skill répond à quelle heure est-il",
+    "quel canal utilises-tu",
+    "comment va le skill météo",
+    "quoi de neuf dans open voice os",
+    "y a-t-il un skill pour les blagues"
+  ],
+  "tags": [
+    "emkay",
+    "openvoiceos",
+    "atlas",
+    "klondike",
+    "developer",
+    "about"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-prospector/main/icon.png"
+}
