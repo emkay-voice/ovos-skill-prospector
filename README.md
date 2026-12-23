@@ -17,7 +17,7 @@ It answers from [OVOS Atlas](https://emkay.ai/atlas/) and [OVOS Klondike Mercant
 
 - "Which skill answers what time is it?" / "Hvilken skill svarer på hvad er klokken?"
 - "Which channel are you on?" / "Hvilken kanal er du på?" – for example: *You are mostly on testing: 31 packages are from that channel. 2 are alpha: core and audio.*
-- "How is the weather skill doing?" / "Hvordan har vejret det?"
+- "How is the weather skill doing?" / "Hvordan har vejret skillen det?"
 - "What's new in OpenVoiceOS?" / "Hvad er der nyt i OVOS?"
 - "Is there a skill for fairy tales?" / "Findes der en skill til vittigheder?"
 - "What breaks if I remove the weather skill?" / "Hvad går i stykker hvis jeg fjerner vejret?"

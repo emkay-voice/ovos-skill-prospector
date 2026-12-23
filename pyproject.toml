@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-prospector"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "OpenVoiceOS' whole ecosystem, asked by voice: which skill would take a sentence, which OVOS channel this device is on, how a skill is doing, what's new and whether a skill for something exists. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}

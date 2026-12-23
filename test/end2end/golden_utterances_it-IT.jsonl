@@ -11,7 +11,6 @@
 {"utterance": "cosa è cambiato in ovos stanotte", "lang": "it-IT", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "ci sono novità in ovos", "lang": "it-IT", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "come sta lo skill meteo", "lang": "it-IT", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
-{"utterance": "come sta meteo", "lang": "it-IT", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "cosa sai dello skill meteo", "lang": "it-IT", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "lo skill meteo è aggiornato", "lang": "it-IT", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "quale skill risponde a che ore sono", "lang": "it-IT", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}

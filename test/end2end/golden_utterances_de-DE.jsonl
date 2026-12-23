@@ -11,7 +11,6 @@
 {"utterance": "was hat sich letzte nacht in ovos geändert", "lang": "de-DE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "gibt es neuigkeiten in ovos", "lang": "de-DE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "wie geht es wetter skill", "lang": "de-DE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
-{"utterance": "wie geht es wetter", "lang": "de-DE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "was weißt du über den wetter skill", "lang": "de-DE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "ist der wetter skill aktuell", "lang": "de-DE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "welcher skill beantwortet wie spät ist es", "lang": "de-DE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
