@@ -67,18 +67,22 @@ def test_local_only_with_nothing_kept(skill):
     assert names(skill) == ["nothing_kept_local_only"]
 
 
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
+
+
 def test_every_language_has_every_file():
-    langs = sorted(p for p in (ROOT / "locale").iterdir() if p.is_dir())
     want = {f.name for f in (ROOT / "locale" / "en-US").iterdir()}
-    for lang in langs:
+    for lang in (ROOT / "locale" / name for name in LANGS):
         assert {f.name for f in lang.iterdir()} == want, lang.name
         assert json.loads((lang / "skill.json").read_text())["skill_id"] == "ovos-skill-prospector.emkay-voice"
 
 
 def test_how_is_something_doing_needs_the_word_skill():
     """"how is grandma doing" and "como está o tempo" are not about a skill."""
-    from pathlib import Path
-    for f in (Path(__file__).resolve().parent.parent / "locale").glob("*/skill_status.intent"):
+    for f in (ROOT / "locale" / name / "skill_status.intent" for name in LANGS):
         for line in f.read_text(encoding="utf-8").splitlines():
             assert "skill" in line.replace("{skill}", ""), f"{f.parent.name}: {line}"
         assert "skill" in f.with_suffix(".required").read_text(encoding="utf-8").split()
