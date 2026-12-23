@@ -11,7 +11,6 @@
 {"utterance": "zer aldatu da ovos en gaur gauean", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "berririk ba al dago ovos en", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "nola dago eguraldia skilla", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
-{"utterance": "nola dago eguraldia", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "zer dakizu eguraldia skillari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "eguraldia skilla eguneratuta dago", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "zein skillek erantzuten dio zer ordu da", "lang": "eu-ES", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}

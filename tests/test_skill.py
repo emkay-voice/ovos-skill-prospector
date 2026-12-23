@@ -73,3 +73,12 @@ def test_every_language_has_every_file():
     for lang in langs:
         assert {f.name for f in lang.iterdir()} == want, lang.name
         assert json.loads((lang / "skill.json").read_text())["skill_id"] == "ovos-skill-prospector.emkay-voice"
+
+
+def test_how_is_something_doing_needs_the_word_skill():
+    """"how is grandma doing" and "como está o tempo" are not about a skill."""
+    from pathlib import Path
+    for f in (Path(__file__).resolve().parent.parent / "locale").glob("*/skill_status.intent"):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            assert "skill" in line.replace("{skill}", ""), f"{f.parent.name}: {line}"
+        assert "skill" in f.with_suffix(".required").read_text(encoding="utf-8").split()

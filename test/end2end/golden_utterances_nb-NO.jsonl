@@ -12,9 +12,8 @@
 {"utterance": "hva er endret i ovos", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "hva ble endret i natt i ovos", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "er det nytt i ovos", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
-{"utterance": "hvordan har været det", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "hvordan har været skillen det", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
-{"utterance": "hvordan står det til med været", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "hvordan står det til med været skillen", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "hva vet du om været skillen", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "er været skillen oppdatert", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "hvilken skill svarer på hva er klokka", "lang": "nb-NO", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}

@@ -11,7 +11,6 @@
 {"utterance": "wat is er vannacht veranderd in ovos", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "is er nieuws in ovos", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "hoe gaat het met de weer skill", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
-{"utterance": "hoe gaat het met weer", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "wat weet je over de weer skill", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "is de weer skill bijgewerkt", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "welke skill beantwoordt hoe laat is het", "lang": "nl-NL", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}

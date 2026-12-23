@@ -11,9 +11,8 @@
 {"utterance": "vad har ändrats i ovos", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "vad ändrades i natt i ovos", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
 {"utterance": "finns det nytt i ovos", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "news.intent", "machine_generated": true}
-{"utterance": "hur mår vädret", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "hur mår vädret skillen", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
-{"utterance": "hur står det till med vädret", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
+{"utterance": "hur står det till med vädret skillen", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "vad vet du om vädret skillen", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "är vädret skillen uppdaterad", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "skill_status.intent", "machine_generated": true}
 {"utterance": "vilken skill svarar på vad är klockan", "lang": "sv-SE", "skill_id": "ovos-skill-prospector.emkay-voice", "intent_label": "which_skill.intent", "machine_generated": true}
